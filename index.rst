@@ -27,9 +27,9 @@
    If not, see <https://www.gnu.org/licenses/>.
 
 
-=====================
-evmfs manual pages
-=====================
+==================================
+process-browserify manual pages
+==================================
 
 .. [1]  `process-browserify`_
 
