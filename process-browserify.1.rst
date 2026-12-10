@@ -190,7 +190,7 @@ See also
 External Resources
 ===================
 
-.. [1]  `@themartiancompany/fs`_
+.. [1]  `@themartiancompany/fs (TMCFS)`_
 .. [3]  `Crash JavaScript`_
 .. [3]  `Crash Bash`_
 .. [4]  `Ethereum Virtual Machine File System (EVMFS)`_
