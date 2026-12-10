@@ -190,7 +190,12 @@ See also
 External Resources
 ===================
 
-.. [1]  `Crash JavaScript`_
-.. [2]  `Crash Bash`_
+.. [1]  `@themartiancompany/fs`_
+.. [3]  `Crash JavaScript`_
+.. [3]  `Crash Bash`_
+.. [4]  `Ethereum Virtual Machine File System (EVMFS)`_
+.. [5]  `Ur`_
+.. [6]  `Pub`_
+.. [7]  `EVM OpenPGP Key Server`_
 
 .. include:: variables.rst
