@@ -26,6 +26,7 @@
 #    along with this program.
 #    If not, see <https://www.gnu.org/licenses/>.
 
+_VERSION ?= 0.0.13
 _PROJECT=process-browserify
 _MAN_DOMAIN ?= process-browserify.man.humaninstrumentalityproject.org
 _GITHUB_NS ?= themartiancompany
