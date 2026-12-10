@@ -68,12 +68,13 @@ build-man:
 	cp \
 	  $(MAN_FILES) \
 	  "index.rst" \
+	  "index.variables.rst" \
 	  "build"; \
 	if [[ "$(_GITHUB_NS)" != ""  ]]; then \
 	  sed \
 	    "s|insert.domain.here|$${_GH_DOMAIN}|g" \
 	    -i \
-	    "build/variables.rst"; \
+	    "build/index.variables.rst"; \
 	fi; \
 	cd \
 	  build; \
