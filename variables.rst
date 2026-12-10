@@ -5,7 +5,7 @@
      https://github.com/themartiancompany/crash-js
 .. _Crash Bash:
      https://github.com/themartiancompany/crash-js
-.. _Ethereum Virtual Machine File System:
+.. _Ethereum Virtual Machine File System (EVMFS):
      https://github.com/themartiancompany/evmfs
 .. _Ur:
      https://github.com/themartiancompany/ur
