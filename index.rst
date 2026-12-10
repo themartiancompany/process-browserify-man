@@ -42,7 +42,7 @@ See also
 Bugs
 ====
 
-https://github.com/themartiancompany/evmfs/-/issues
+https://github.com/themartiancompany/process-browserify/-/issues
 
 
 Copyright
