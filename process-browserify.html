@@ -1,0 +1,494 @@
+<!-- Creator     : groff version 1.24.1 -->
+<!-- CreationDate: Thu Dec 10 23:11:52 2026 -->
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta name="generator" content="groff -Thtml, see www.gnu.org">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Content-Style" content="text/css">
+<style type="text/css">
+       p       { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       pre     { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       table   { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       h1      { text-align: center }
+</style>
+<title>The Martian Company&rsquo;s Javascript Process Module</title>
+
+</head>
+<body>
+
+<h1 align="center">The Martian Company&rsquo;s Javascript Process Module</h1>
+
+<a href="#Name">Name</a><br>
+<a href="#Synopsis">Synopsis</a><br>
+<a href="#Description">Description</a><br>
+<a href="#Usage">Usage</a><br>
+<a href="#Available functions">Available functions</a><br>
+<a href="#Available variables">Available variables</a><br>
+<a href="#Bugs">Bugs</a><br>
+<a href="#Copyright">Copyright</a><br>
+<a href="#See also">See also</a><br>
+<a href="#External Resources">External Resources</a><br>
+
+<hr>
+
+
+<h2>Name
+<a name="Name"></a>
+</h2>
+
+
+<p style="margin-left:6%; margin-top: 1em">The Martian
+Company&rsquo;s Javascript Process Module - The Martian
+Company Javascript Process module</p>
+
+<h2>Synopsis
+<a name="Synopsis"></a>
+</h2>
+
+
+<p style="margin-left:10%; margin-top: 1em">const <br>
+_process = <br>
+require( <br>
+&quot;process-browserify&quot;);</p>
+
+<h2>Description
+<a name="Description"></a>
+</h2>
+
+
+<p style="margin-left:6%; margin-top: 1em">This is the man
+page for the system-wide version of The Martian Company's
+platform-independent Javascript Process module
+<i>process-browserify</i>, which dynamically loads at
+runtime an appropriate native file system module.</p>
+
+<h2>Usage
+<a name="Usage"></a>
+</h2>
+
+
+<p style="margin-left:6%; margin-top: 1em">In order for a
+standard <i>process</i>-using module to seamlessly work in a
+browser, just declare using webpack, just add
+<i>process-browserify</i> to its dependencies.</p>
+
+<p style="margin-left:6%; margin-top: 1em">For example in a
+<i>webpack.config.cjs</i> file.</p>
+
+<p style="margin-left:10%; margin-top: 1em">const <br>
+_path = <br>
+require( <br>
+&quot;path&quot;); <br>
+module.exports = { <br>
+entry: <br>
+'./my-node-module', <br>
+output: <br>
+_output, <br>
+optimization: { <br>
+moduleIds: 'deterministic', <br>
+}, <br>
+resolve: { <br>
+fallback: { <br>
+&quot;process&quot;: <br>
+_path.resolve( <br>
+__dirname, <br>
+'node_modules/process-browserify/process'), <br>
+}, <br>
+}, <br>
+};</p>
+
+<p style="margin-left:6%; margin-top: 1em">If you stumbled
+upon this module because you want to run your Javascript
+programs anywhere and prefer a Bash-like style for your code
+and you are looking for a library which allows exactly the
+same workflow of a Bash script with zero code changes, the
+Crash Javascript [1] library is probably what you are
+looking for.</p>
+
+<h2>Available functions
+<a name="Available functions"></a>
+</h2>
+
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="5%">
+
+
+<p style="margin-top: 1em">argv</p></td>
+<td width="86%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">It treats the
+URL parameters as command-line parameters.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="6%">
+
+
+<p style="margin-top: 1em">chdir</p></td>
+<td width="85%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">It's the
+<i>cd</i> command for OPFS. Since the standard does not
+foresee any way to set the current directory a
+<i>CURRENT_DIR</i> attribute has been added to the
+<i>tmcfs</i> module.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="4%">
+
+
+<p style="margin-top: 1em">cwd</p></td>
+<td width="87%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">It returns the
+current directory. On browsers it's the value of
+<i>fs.CURRENT_DIR</i>.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="4%">
+
+
+<p style="margin-top: 1em">env</p></td>
+<td width="87%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">On Node.js
+<i>process.env</i> is a variable, so given in a browser,
+it's <i>window</i> evaluated at <i>process</i> module import
+time.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="7%">
+
+
+<p style="margin-top: 1em">envGet</p></td>
+<td width="84%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">On Node.js
+<i>process.env</i> is a variable, so given in a browser it's
+<i>window</i>, it's convenient to be able to pass it an
+argument to retrieve the variable directly.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="5%">
+
+
+<p style="margin-top: 1em">exit</p></td>
+<td width="86%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">On browsers it
+<i>throw</i>s.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="7%">
+
+
+<p style="margin-top: 1em">stdout</p></td>
+<td width="84%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">It's the
+<i>stream-browserify</i> module.</p>
+
+<h2>Available variables
+<a name="Available variables"></a>
+</h2>
+
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="9%">
+
+
+<p style="margin-top: 1em">browser</p></td>
+<td width="82%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">True on
+browsers, false otherwise.</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="10%">
+
+
+<p style="margin-top: 1em">platform</p></td>
+<td width="81%">
+</td></tr>
+</table>
+
+<p style="margin-left:9%; margin-top: 1em">On browsers it
+returns <i>browser</i>.</p>
+
+<h2>Bugs
+<a name="Bugs"></a>
+</h2>
+
+
+
+<p style="margin-left:6%; margin-top: 1em">&lt;https://github.com/themartiancompany/process-browserify/-/issues&gt;</p>
+
+<h2>Copyright
+<a name="Copyright"></a>
+</h2>
+
+
+<p style="margin-left:6%; margin-top: 1em">Copyright
+Pellegrino Prevete. AGPL-3.0.</p>
+
+<h2>See also
+<a name="See also"></a>
+</h2>
+
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="16%">
+
+
+<p style="margin-top: 1em">tmcfs</p></td>
+<td width="75%">
+</td></tr>
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="16%">
+
+
+<p style="margin-top: 1em">opfs</p></td>
+<td width="75%">
+</td></tr>
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="16%">
+
+
+<p style="margin-top: 1em">libcrash-js</p></td>
+<td width="75%">
+</td></tr>
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="16%">
+
+
+<p style="margin-top: 1em">libcrash-bash</p></td>
+<td width="75%">
+</td></tr>
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="2%">
+
+
+<p style="margin-top: 1em">&bull;</p></td>
+<td width="1%"></td>
+<td width="16%">
+
+
+<p style="margin-top: 1em">libcrash-gpg</p></td>
+<td width="75%">
+</td></tr>
+</table>
+
+<h2>External Resources
+<a name="External Resources"></a>
+</h2>
+
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="4%">
+
+
+<p style="margin-top: 1em">[1]</p></td>
+<td width="3%"></td>
+<td width="87%">
+
+
+<p style="margin-top: 1em">@themartiancompany/fs (TMCFS)
+&lt;https://github.com/themartiancompany/ tmcfs&gt;</p></td></tr>
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="4%">
+
+
+<p style="margin-top: 1em">[2]</p></td>
+<td width="3%"></td>
+<td width="87%">
+
+
+<p style="margin-top: 1em">Crash JavaScript
+&lt;https://github.com/themartiancompany/crash-js&gt;</p> </td></tr>
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="4%">
+
+
+<p style="margin-top: 1em">[3]</p></td>
+<td width="3%"></td>
+<td width="87%">
+
+
+<p style="margin-top: 1em">Crash Bash
+&lt;https://github.com/themartiancompany/crash-js&gt;</p> </td></tr>
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="4%">
+
+
+<p style="margin-top: 1em">[4]</p></td>
+<td width="3%"></td>
+<td width="87%">
+
+
+<p style="margin-top: 1em">Ethereum Virtual Machine File
+System (EVMFS) &lt;https://github.com/
+themartiancompany/evmfs&gt;</p> </td></tr>
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="4%">
+
+
+<p style="margin-top: 1em">[5]</p></td>
+<td width="3%"></td>
+<td width="87%">
+
+
+<p style="margin-top: 1em">Ur
+&lt;https://github.com/themartiancompany/ur&gt;</p> </td></tr>
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="4%">
+
+
+<p style="margin-top: 1em">[6]</p></td>
+<td width="3%"></td>
+<td width="87%">
+
+
+<p style="margin-top: 1em">Pub
+&lt;https://github.com/themartiancompany/pub&gt;</p> </td></tr>
+<tr valign="top" align="left">
+<td width="6%"></td>
+<td width="4%">
+
+
+<p style="margin-top: 1em">[7]</p></td>
+<td width="3%"></td>
+<td width="87%">
+
+
+<p style="margin-top: 1em">EVM OpenPGP Key Server
+&lt;https://github.com/themartiancompany/
+evm-openpgp-keyserver&gt;</p> </td></tr>
+ </table>
+<hr>
+</body>
+</html>
