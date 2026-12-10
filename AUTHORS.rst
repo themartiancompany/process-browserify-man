@@ -28,7 +28,7 @@
 
 
 ==============================================
-EVM Contracts Tools manuals authors
+Process Browserify manuals authors
 ==============================================
 
 * Pellegrino Prevete

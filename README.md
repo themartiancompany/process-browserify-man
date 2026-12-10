@@ -24,10 +24,10 @@
 [comment]: <> (with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
-# EVM Contracts Tools manual
+# Process Browserify (`process-browserify`) manuals
 
-The [EVM Contracts Tools](
-  https://github.com/themartiancompany/evm-contracts-tools)
+The [Process Browserify](
+  https://github.com/themartiancompany/process-browserify)
 manuals.
 
 ## Installation
@@ -40,12 +40,12 @@ make \
   install
 ```
 
-The tools have been published officially on the
+The module has been published officially on the
 the uncensorable
 [Ur](
   https://github.com/themartiancompany/ur)
 user repository and application store as
-`evm-contracts-tools`.
+`process-browserify`.
 The source code is published on the
 [Ethereum Virtual Machine File System](
   https://github.com/themartiancompany/evmfs)
@@ -55,27 +55,27 @@ To install it from there just type
 
 ```bash
 ur \
-  evm-contracts-tools
+  process-browserify
 ```
 
 A censorable HTTP Github mirror of the recipe published there,
 containing a full list of the software dependencies needed to run the
 tools is hosted on
-[evm-contracts-tools-ur](
-  https://github.com/themartiancompany/evm-contracts-tools-ur).
+[process-browserify-ur](
+  https://github.com/themartiancompany/process-browserify-ur).
 Be aware the mirror could go offline any time as Github and more
 in general all HTTP resources are inherently unstable and censorable.
 
-A package has also been released on NPM as `evm-wallet.js` and
+A package has also been released on NPM as `process-browserify` and
 can be installed with
 
 ```bash
 npm \
   install \
-    evm-contracts-tools
+    process-browserify
 ```
 
 ## License
 
-This program is released by Pellegrino Prevete under the terms
+The files in this repository are released by Pellegrino Prevete under the terms
 of the GNU Affero General Public License version 3.
